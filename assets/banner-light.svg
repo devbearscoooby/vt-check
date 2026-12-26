@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="vt-check: ask VirusTotal about a file, URL, domain or IP">
+  <defs>
+    <clipPath id="clip">
+      <rect width="1200" height="320" rx="24"/>
+    </clipPath>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.55" stop-color="#f1f8ff"/>
+      <stop offset="1" stop-color="#e6f7f5"/>
+    </linearGradient>
+    <radialGradient id="glow-cyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-green" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#10b981" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="0.55" stop-color="#0e7490"/>
+      <stop offset="1" stop-color="#0d9488"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#cbd5e1" stroke-width="1" opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+    <circle cx="1060" cy="30" r="280" fill="url(#glow-cyan)"/>
+    <circle cx="160" cy="330" r="260" fill="url(#glow-green)"/>
+
+    <rect x="64" y="60" width="350" height="30" rx="15" fill="#e0f2fe" stroke="#7dd3fc" stroke-opacity="0.9"/>
+    <text x="80" y="80" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" letter-spacing="1.2" fill="#0369a1">VIRUSTOTAL API v3 · ZERO DEPENDENCIES</text>
+
+    <text x="64" y="172" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="80" font-weight="800" letter-spacing="-2" fill="url(#title)">vt-check</text>
+
+    <text x="66" y="212" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" fill="#475569">Know what you’re opening before you open it.</text>
+
+    <g font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">
+      <rect x="64" y="240" width="110" height="30" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+      <circle cx="80" cy="255" r="3.5" fill="#10b981"/>
+      <text x="92" y="260" fill="#334155">hash-first</text>
+
+      <rect x="186" y="240" width="134" height="30" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+      <circle cx="202" cy="255" r="3.5" fill="#0ea5e9"/>
+      <text x="214" y="260" fill="#334155">verdict engine</text>
+
+      <rect x="332" y="240" width="156" height="30" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+      <circle cx="348" cy="255" r="3.5" fill="#8b5cf6"/>
+      <text x="360" y="260" fill="#334155">rate-limit aware</text>
+
+      <rect x="500" y="240" width="108" height="30" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+      <circle cx="516" cy="255" r="3.5" fill="#f59e0b"/>
+      <text x="528" y="260" fill="#334155">207 tests</text>
+    </g>
+
+    <rect x="764" y="54" width="380" height="212" rx="16" fill="#0b1220" stroke="#1e293b" stroke-width="1.5"/>
+    <path d="M764 86h380" stroke="#1e293b" stroke-width="1"/>
+    <circle cx="786" cy="70" r="5" fill="#f87171"/>
+    <circle cx="804" cy="70" r="5" fill="#fbbf24"/>
+    <circle cx="822" cy="70" r="5" fill="#34d399"/>
+    <text x="954" y="74" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#64748b">payload.exe — vt-check</text>
+
+    <g font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace">
+      <text x="786" y="114" font-size="14"><tspan fill="#38bdf8">$</tspan><tspan fill="#e2e8f0"> vt-check payload.exe</tspan></text>
+      <text x="786" y="142" font-size="15" font-weight="700" fill="#34d399">[OK] CLEAN     0/70 engines</text>
+      <text x="786" y="168" font-size="13" fill="#94a3b8">sha256  9f2b…0000</text>
+      <text x="786" y="192" font-size="13" fill="#94a3b8">size    22.9 MB · PE32 executable</text>
+      <text x="786" y="216" font-size="12.5" fill="#64748b">- 0/70 completed engines flagged it</text>
+      <text x="786" y="244" font-size="12.5" fill="#38bdf8">virustotal.com/gui/file/9f2b…</text>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="318" rx="24" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+</svg>
